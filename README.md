@@ -5,7 +5,9 @@ A full-stack app where customers browse and book properties and admins manage li
 **Live:** https://airbnb2-gz7o.onrender.com/listings
 > Hosted on a free tier, so the first load may take ~30 seconds.
 
-![Demo](./screenshots/demo.gif)
+## Demo
+
+![Wanderlust Demo](./screenshots/demo.gif)
 
 ## Features
 - Booking date-overlap detection (rejects clashing reservations)
